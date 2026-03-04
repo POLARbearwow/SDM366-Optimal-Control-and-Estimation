@@ -1,3 +1,10 @@
+# 双足TRON 强化学习
+
+### 项目成绩 班级第二
+https://private-user-images.githubusercontent.com/121331111/558028552-4eb6f368-f1e8-4cfd-b8c9-e2ec4f3025ed.mp4
+
+![mujoco](Slides/image1.jpg)
+
 observation:
 root_state:(nums_env,13)
     0:2 is position
